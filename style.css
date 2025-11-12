@@ -105,8 +105,9 @@ section {
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 20px;
 }
+
 .card {
-  background: #fff;
+  background: #161934;
   padding: 20px;
   border-radius: 12px;
   box-shadow: 0 4px 12px rgba(0,0,0,0.1);
@@ -123,27 +124,19 @@ section {
 
 /* Contact */
 .contact-btn {
-  display: inline-flex;
+  display: flex;
   justify-content: center;
   gap: 40px;
   margin-top: 30px;
 }
 
-.github {
-  background-color:#333;
-}
-
-.linkedin {
-  background-color:white;
+.linkedin, .github, .gmail {
+  background-color:#161934;
 }
 
 button img {
   width: 50px;
-  height: 50px;
-}
-
-.gmail {
-  background-color: #f5eae9;
+  height: auto;
 }
 
 .linkedin, .github, .gmail {
